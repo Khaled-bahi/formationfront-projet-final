@@ -24,7 +24,7 @@ const lowStock = document.getElementById("lowstock");
 
 
 const API_URL="https://api.restful-api.dev/collections/inventory-products/objects";
-const API_KEY="eb8d734b-ebda-4511-9ca6-305227bcf638";
+const API_KEY="dir la clé ta3k";
 
 const headers={
     "x-api-key":API_KEY,
